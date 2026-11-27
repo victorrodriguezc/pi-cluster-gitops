@@ -30,6 +30,8 @@ spec:
         service: http://home-assistant.homeassistant.svc.cluster.local:8123
       - hostname: immich.victorlab.work
         service: http://immich-server.immich.svc.cluster.local:2283
+      - hostname: jellyfin.victorlab.work
+        service: http://jellyfin.jellyfin.svc.cluster.local:8096
       secretName: tunnel-credentials
       tunnelId: 331780f8-f1af-42a9-b3bf-0427cd5e70b3
       tunnelName: homelab-tunnel
